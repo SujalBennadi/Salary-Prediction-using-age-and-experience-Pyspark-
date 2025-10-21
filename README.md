@@ -2,7 +2,7 @@
 
 ## 📘 Project Overview
 This project predicts employee salaries based on their **Age** and **Experience** using **PySpark’s Machine Learning (MLlib)** library.  
-The goal is to demonstrate how distributed machine learning can be applied to real-world regression problems efficiently using Spark.
+The goal is to demonstrate how distributed machine learning can be applied to real-world regression problems efficiently using PySpark.
 
 ---
 
@@ -10,7 +10,7 @@ The goal is to demonstrate how distributed machine learning can be applied to re
 - Load and preprocess employee data
 - Combine multiple features (`Age`, `Experience`) into a single feature vector
 - Train a **Linear Regression** model to predict `Salary`
-- Evaluate model performance using metrics like RMSE and R²
+- Evaluate model and predict the salary.
 
 ---
 
