@@ -1,12 +1,12 @@
-# 💼 Salary Prediction using Linear Regression (PySpark)
+#  Salary Prediction using Linear Regression (PySpark)
 
-## 📘 Project Overview
+## Project Overview
 This project predicts employee salaries based on their **Age** and **Experience** using **PySpark’s Machine Learning (MLlib)** library.  
 The goal is to demonstrate how distributed machine learning can be applied to real-world regression problems efficiently using PySpark.
 
 ---
 
-## 🧠 Objectives
+##  Objectives
 - Load and preprocess employee data
 - Combine multiple features (`Age`, `Experience`) into a single feature vector
 - Train a **Linear Regression** model to predict `Salary`
@@ -14,7 +14,7 @@ The goal is to demonstrate how distributed machine learning can be applied to re
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 - **Language:** Python  
 - **Framework:** Apache Spark (PySpark)  
 - **Libraries:** pyspark.ml (for ML pipeline)  
@@ -22,7 +22,7 @@ The goal is to demonstrate how distributed machine learning can be applied to re
 
 ---
 
-## 🧩 Dataset Description
+##  Dataset Description
 The dataset contains the following columns:
 
 | Column Name | Description |
@@ -41,9 +41,9 @@ Example data:
 
 ---
 
-## 🧮 Steps in the Notebook
+##  Steps in the Notebook
 
-### 1️⃣ Import Required Libraries
+###  Import Required Libraries
 ```python
 from pyspark.sql import SparkSession
 from pyspark.ml.feature import VectorAssembler
